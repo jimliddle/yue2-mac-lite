@@ -42,7 +42,7 @@ exec "$cli" \
   --model "$model_dir" \
   --backend metal \
   --threads 12 \
-  --text "$lyrics" \
+  --lyrics "$lyrics" \
   --request-option "style=$style" \
   --request-option cot=full \
   --request-option num_inference_steps=8 \
