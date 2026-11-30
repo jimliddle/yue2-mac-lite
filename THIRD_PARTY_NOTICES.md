@@ -6,9 +6,9 @@ installer downloads the following files from their publishers.
 ## audio.cpp
 
 - Source: <https://github.com/0xShug0/audio.cpp>
-- Downloaded release: `v0.9.1`, macOS arm64 Metal archive
+- Downloaded release: `v0.9.6`, macOS arm64 Metal archive
 - Copyright: ShugoAI LLC and audio.cpp contributors
-- Licence: [Apache License 2.0](https://github.com/0xShug0/audio.cpp/blob/v0.9.1/LICENSE)
+- Licence: [Apache License 2.0](https://github.com/0xShug0/audio.cpp/blob/v0.9.6/LICENSE)
 
 The release archive includes its upstream licence file. YuE2 Mac Lite does not
 modify or redistribute the archive.
@@ -45,3 +45,20 @@ requires.
 
 YuE2 Mac Lite is an independent installer and launcher. It is not affiliated
 with or endorsed by the YuE2 or audio.cpp projects.
+
+## SheetSage2 transcription model
+
+The optional transcription installer downloads a self-contained GGUF conversion
+containing the SheetSage2 task weights and its MERT-v2-FullSong backbone.
+
+- Original SheetSage2 model: <https://huggingface.co/m-a-p/SheetSage2>
+- Original MERT-v2-FullSong backbone: <https://huggingface.co/m-a-p/MERT-v2-FullSong>
+- GGUF conversion: <https://huggingface.co/audio-cpp/SheetSage2-GGUF>
+- GGUF revision: `4e88814450385334524e50df43724af583f74206`
+- Licence: CC BY-NC 4.0
+
+The conversion is not an official upstream SheetSage2 release. It retains the
+non-commercial restriction of the upstream weights. Attribute the original
+SheetSage2 and MERT2 creators and source repositories, and identify the GGUF
+conversion and merged weights when redistributing them. The installer downloads
+the model separately and verifies it with a pinned SHA-256 hash.

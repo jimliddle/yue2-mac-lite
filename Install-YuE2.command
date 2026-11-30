@@ -5,11 +5,11 @@
 set -euo pipefail
 
 project_dir="${0:A:h}"
-runtime_version="0.9.1"
+runtime_version="0.9.6"
 model_revision="eb116220931de5f373d024d48800338178c7de51"
-runtime_archive="audio-v0.9.1-bin-macos-arm64-metal.tar.gz"
-runtime_sha256="960436787b84bf137a70ea1713ac460207ef2ac7b2617380fb7a1f4650d1100d"
-runtime_url="https://github.com/0xShug0/audio.cpp/releases/download/v0.9.1/$runtime_archive"
+runtime_archive="audio-v0.9.6-bin-macos-arm64-metal.tar.gz"
+runtime_sha256="11848bf10d1142f18ec852051ff8dcd90c12b65b95e6f902b487bae565e3dfe0"
+runtime_url="https://github.com/0xShug0/audio.cpp/releases/download/v0.9.6/$runtime_archive"
 model_base="https://huggingface.co/audio-cpp/Yue2-3B-GGUF/resolve/$model_revision"
 download_cache="${YUE2_DOWNLOAD_CACHE:-}"
 
@@ -152,3 +152,4 @@ fetch "VAE config" "$model_base/sidecars/yue2-vae-config.json?download=true" "$m
 print ""
 print "Installation complete."
 print "Double-click Start-YuE2.command to open the local web interface."
+print "Optional transcription can be added with Install-Transcription.command."

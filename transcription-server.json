@@ -1,0 +1,22 @@
+{
+  "host": "127.0.0.1",
+  "port": 8081,
+  "backend": "metal",
+  "device": 0,
+  "threads": 12,
+  "lazy_load": true,
+  "max_loaded_models": 1,
+  "models": [
+    {
+      "id": "sheetsage2",
+      "family": "sheetsage2",
+      "path": "models/SheetSage2-GGUF/sheetsage2-orig.gguf",
+      "model_spec_override": "runtime/audio.cpp/model_specs/sheetsage2.json",
+      "task": "midi",
+      "mode": "offline",
+      "session_options": {
+        "sheetsage2.attention_tile_rows": "1024"
+      }
+    }
+  ]
+}
