@@ -106,8 +106,8 @@ fetch() {
 
 cli="$project_dir/runtime/audio.cpp/audiocpp_cli"
 [[ -x "$cli" ]] || fail "install YuE2 Mac Lite with Install-YuE2.command first"
-"$cli" --version | /usr/bin/grep -q '^audio.cpp 0.9.6$' || \
-  fail "transcription requires the audio.cpp 0.9.6 runtime from Install-YuE2.command"
+"$cli" --version | /usr/bin/grep -q '^audio.cpp 0.9.7$' || \
+  fail "transcription requires the audio.cpp 0.9.7 runtime from Install-YuE2.command"
 
 available_kb="$(/bin/df -Pk "$project_dir" | /usr/bin/awk 'NR == 2 {print $4}')"
 required_kb=$((4 * 1024 * 1024))
