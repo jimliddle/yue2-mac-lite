@@ -6,9 +6,9 @@ installer downloads the following files from their publishers.
 ## audio.cpp
 
 - Source: <https://github.com/0xShug0/audio.cpp>
-- Downloaded release: `v0.9.6`, macOS arm64 Metal archive
+- Downloaded release: `v0.9.7`, macOS arm64 Metal archive
 - Copyright: ShugoAI LLC and audio.cpp contributors
-- Licence: [Apache License 2.0](https://github.com/0xShug0/audio.cpp/blob/v0.9.6/LICENSE)
+- Licence: [Apache License 2.0](https://github.com/0xShug0/audio.cpp/blob/v0.9.7/LICENSE)
 
 The release archive includes its upstream licence file. YuE2 Mac Lite does not
 modify or redistribute the archive.

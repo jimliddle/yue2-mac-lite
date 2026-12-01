@@ -16,7 +16,7 @@ everything runs locally.
 - Full BF16 YuE2 model and F32 decoder
 - Optional local transcription from audio to an editable score
 - Cover generation using a transcribed score
-- audio.cpp 0.9.6
+- audio.cpp 0.9.7
 
 The repository contains the installer, launchers and configuration. The
 audio.cpp binaries and YuE2 model files are downloaded during installation and
@@ -114,7 +114,7 @@ Chorus
 
 ## Installed versions
 
-- audio.cpp `0.9.6`, macOS arm64 Metal build
+- audio.cpp `0.9.7`, macOS arm64 Metal build
 - `audio-cpp/Yue2-3B-GGUF` revision
   `eb116220931de5f373d024d48800338178c7de51`
 - YuE2-3B BF16 model
